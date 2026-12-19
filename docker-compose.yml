@@ -31,7 +31,7 @@ services:
   ollama-cpu:
     profiles:
       - standard
-    image: ollama/ollama:0.32.14@sha256:9d30908e41144b1f1da89b9d8e33c07e4aeb43ff41a8660241b1686e2cc330ad
+    image: ollama/ollama:0.40.25@sha256:d77166071334b4e4f1047054cbf9492e444b2d34dcd4b4dea571ef3aeeed896d
     volumes:
       - ${BASE_STACK_DIR}/models:/root/.ollama
       - ./entry.sh:/entry.sh
